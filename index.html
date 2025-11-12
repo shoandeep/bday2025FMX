@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Happy Birthday, FMX 🎂❤️</title>
+  <meta name="description" content="A little website to wish you the happiest birthday, with love." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <audio id="bg-music" src="assets/audio/song.mp3" preload="auto"></audio>
+
+  <div class="background">
+    <div class="stars"></div>
+    <div class="twinkle"></div>
+    <div class="hearts" aria-hidden="true"></div>
+  </div>
+
+  <header class="hero" role="banner">
+    <img class="hero-photo" src="assets/images/main.jpg" alt="Her smiling portrait" />
+    <h1 class="title">Happy Birthday, <span id="name">Sayang</span> 🎉</h1>
+    <p class="subtitle">Hope this day you'll enjoy, Happy Birthday Amoi ❤️</p>
+
+    <div class="cta">
+      <button id="playBtn" class="btn primary">Play a Surprise</button>
+      <button id="scrollBtn" class="btn ghost">See Our Memories</button>
+    </div>
+
+    <div class="typewriter" id="typewriter" aria-live="polite"></div>
+  </header>
+
+  <main>
+    <section id="memories" class="section">
+      <h2>Our Memories</h2>
+  <div class="carousel fade fixed-memories" aria-roledescription="carousel">
+        <button class="nav prev" aria-label="Previous">‹</button>
+        <ul class="slides">
+          <li class="slide"><img src="assets/images/photo1.jpg" alt="Memory 1"/></li>
+          <li class="slide"><img src="assets/images/photo2.jpg" alt="Memory 2"/></li>
+          <li class="slide"><img src="assets/images/photo3.jpg" alt="Memory 3"/></li>
+          <li class="slide"><img src="assets/images/photo4.jpg" alt="Memory 4"/></li>
+          <li class="slide"><img src="assets/images/photo5.jpg" alt="Memory 5"/></li>
+          <li class="slide"><img src="assets/images/photo6.jpg" alt="Memory 6"/></li>
+          <li class="slide"><img src="assets/images/photo7.jpg" alt="Memory 7"/></li>
+          <li class="slide"><img src="assets/images/photo8.jpg" alt="Memory 8"/></li>
+          <li class="slide"><img src="assets/images/photo9.jpg" alt="Memory 9"/></li>
+          <li class="slide"><img src="assets/images/photo10.jpg" alt="Memory 10"/></li>
+          <li class="slide"><img src="assets/images/photo11.jpg" alt="Memory 11"/></li>
+          <li class="slide"><img src="assets/images/photo12.jpg" alt="Memory 12"/></li>
+          <li class="slide"><img src="assets/images/photo13.jpg" alt="Memory 13"/></li>
+        </ul>
+        <button class="nav next" aria-label="Next">›</button>
+      </div>
+    </section>
+
+    <section id="timeline" class="section">
+      <h2>The Beautiful Person You Are</h2>
+      <div class="twocol">
+        <div class="col col-text">
+          <div class="timeline" aria-label="Qualities that make you amazing">
+            <div class="event">
+              <div class="dot"></div>
+              <p><strong>Your kindness</strong> The way you lift people without needing credit.</p>
+            </div>
+            <div class="event">
+              <div class="dot"></div>
+              <p><strong>Your resilience</strong> How you keep going, even when the world gets heavy.</p>
+            </div>
+            <div class="event">
+              <div class="dot"></div>
+              <p><strong>Your smile and laughter</strong> Instantly turning ordinary moments into bright ones.</p>
+            </div>
+            <div class="event">
+              <div class="dot"></div>
+              <p><strong>Your empathy</strong> How you notice what others feel before they say a word.</p>
+            </div>
+            <div class="event">
+              <div class="dot"></div>
+              <p><strong>Your dreams</strong> Big, brave, and worth cheering for every single day.</p>
+            </div>
+            <div class="event">
+              <div class="dot"></div>
+              <p><strong>Your talents</strong> Limitless beyond the eyes can see.</p>
+            </div>
+            <div class="event">
+              <div class="dot"></div>
+              <p><strong>Fantastic Friend</strong> Caring, Kind and Supportive, always there to be a helping hand.</p>
+            </div>
+            <div class="event">
+              <div class="dot"></div>
+              <p><strong>Amazing Daughter</strong> Being there when they need you most, loving them till the ends of the earth.</p>
+            </div>
+            <div class="event">
+              <div class="dot"></div>
+              <p><strong>Resilient Leader</strong> Despite the toughest of times, you manage to pull your team and amaze us with your leadership and resilience.</p>
+            </div>
+            <div class="event">
+              <div class="dot"></div>
+              <p><strong>Amazing Girlfriend</strong> To love is to understand and to understand is to trust. Your trust and love for me goes beyond miles.</p>
+            </div>
+          </div>
+        </div>
+        <aside class="col col-gallery">
+          <div class="carousel qualities fade fixed-qualities" aria-roledescription="carousel" aria-label="Her beautiful qualities">
+            <button class="nav prev" aria-label="Previous">‹</button>
+            <ul class="slides">
+              <li class="slide">
+                <figure>
+                  <img src="assets/images/athletic.jpg" alt="Athletic" />
+                  <figcaption>Athletic! strong, disciplined, and always up for a challenge.</figcaption>
+                </figure>
+              </li>
+              <li class="slide">
+                <figure>
+                  <img src="assets/images/beauty.jpg" alt="Beauty" />
+                  <figcaption>Beauty inside and out, the kind that makes the room softer.</figcaption>
+                </figure>
+              </li>
+              <li class="slide">
+                <figure>
+                  <img src="assets/images/fun.jpg" alt="Fun" />
+                  <figcaption>The fun you bring with sunshine and spontaneity everywhere you go.</figcaption>
+                </figure>
+              </li>
+              <li class="slide">
+                <figure>
+                  <img src="assets/images/loving.jpg" alt="Loving" />
+                  <figcaption>Loving and thoughtful gestures that speak louder than words.</figcaption>
+                </figure>
+              </li>
+              <li class="slide">
+                <figure>
+                  <img src="assets/images/passionate.jpg" alt="Passionate" />
+                  <figcaption>Passionate as to how you pour your heart into everything you do.</figcaption>
+                </figure>
+              </li>
+              <li class="slide">
+                <figure>
+                  <img src="assets/images/quirky and cute.jpg" alt="Quirky and Cute" />
+                  <figcaption>Quirky & Cute with the little things that make you uniquely you.</figcaption>
+                </figure>
+              </li>
+              <li class="slide">
+                <figure>
+                  <img src="assets/images/talented.jpg" alt="Talented" />
+                  <figcaption>Talented as your gifts keep surprising everyone around you.</figcaption>
+                </figure>
+              </li>
+              <li class="slide">
+                <figure>
+                  <img src="assets/images/traveller.jpg" alt="Traveller" />
+                  <figcaption>Traveller with curious eyes and a brave heart for the world.</figcaption>
+                </figure>
+              </li>
+            </ul>
+            <button class="nav next" aria-label="Next">›</button>
+            <div class="carousel-caption" role="note" aria-live="polite"></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="letter" class="section letter" aria-label="A Letter To You">
+      <h2>A Letter To You</h2>
+      <div class="letter-stack" aria-hidden="false">
+        <div class="envelope" role="button" tabindex="0" aria-controls="love-letter-paper" aria-expanded="false">
+          <div class="flap"></div>
+          <div class="body"></div>
+          <div class="seal"></div>
+        </div>
+        <div class="paper" id="love-letter-paper" role="article" aria-live="polite" aria-hidden="true">
+          <div class="paper-inner">
+            <p>
+              My dearest Laoban, 
+            </p>
+            <p>
+              On this special day, I want to take a moment to celebrate the incredible person you are. 
+              More than a month ago, I remember looking at you at thinking “Wow, she is the most amazing person I have ever met!” Safe to say, that feeling has only grown and will continue to grow for the time to come. You have been an idol, inspiration and the source of my happiness and I can never thank you enough for the love and compassion you shower to me, for the time you take in talking and layaning my hamsapness (U also but today is your day) and even all the gifts you shower me with as each single one came with thought and love in them and I treasure every single one of them! You have grown into a beautiful woman and I cant wait to grow with you for the years to come, all the adventures you will go on, all the drama you will face, I hope to face them together as you have shown me sometimes a kind heart is all it takes to take on this world. You are definitely my no 1 surprise of 2025 cause never would I thought I will end my uni life in the start of something so special and so chinese hehehe. And yes as much as I tease you for it I love when u make ur snarky remarks at me etc cause I know that in the heat of the world, you can find comfort in me. Here is to an amazing birthday to an amazing person *My Amazing Person ahem* I hope we can face all challenges together and for us to experience the world together!
+            </p>
+            <p>
+              As you blow out the candles today, know that my wishes for you are filled with love and hope.
+              May this year bring you endless joy, new adventures, and dreams fulfilled.
+              And again, thank you for saying yes at the BRT, my nerves were shaking hehe. I love you and HAPPY BIRTHDAY!
+            </p>
+            <p>
+              I love you and HAPPY BIRTHDAY! Stay you and stay awesome!.
+            </p>
+            <p class="signature">From your favourite brown boy</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="wish" class="section wish">
+      <h2>Make a Wish ✨</h2>
+      <div class="cake3d-wrap">
+        <!-- 3D Spline viewer (replace data-spline-url with your scene.splinecode URL) -->
+        <spline-viewer id="splineCake" data-spline-url="https://prod.spline.design/REPLACE_WITH_SCENE_URL/scene.splinecode" aria-label="3D Birthday Cake" style="display:none"></spline-viewer>
+
+        <!-- Fallback CSS cake shown if Spline isn't available -->
+        <div class="cake fallback-cake">
+          <div class="plate"></div>
+          <div class="layers"></div>
+          <div class="candle">
+            <div class="wick"></div>
+            <div class="flame"></div>
+          </div>
+        </div>
+      </div>
+      <button id="confettiBtn" class="btn primary">Blow the Candle</button>
+    </section>
+  </main>
+
+  <div id="surpriseModal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+    <div class="modal-content">
+      <h3 id="modalTitle">Surprise! 💖</h3>
+      <p>I made this just for you. Press play and smile.</p>
+      <div class="modal-actions">
+        <button id="playMusic" class="btn primary">Play Music</button>
+        <button id="closeModal" class="btn ghost">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Made with love and no tears :'D' • <span id="year"></span></p>
+  </footer>
+  <div class="cursor-heart" aria-hidden="true"></div>
+  <!-- Spline web component (optional; will fallback if offline) -->
+  <script type="module" src="https://unpkg.com/@splinetool/viewer@latest/build/spline-viewer.js"></script>
+  <script src="js/confetti.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
